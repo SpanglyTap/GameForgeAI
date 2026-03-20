@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameForge AI — The AI-Powered Roblox Game Studio</title>
+  <meta name="description" content="Build, launch, and monetize Roblox games faster with AI. Generate scripts, game ideas, thumbnails, and marketing plans — all in one platform." />
+  <meta property="og:title" content="GameForge AI" />
+  <meta property="og:description" content="The complete AI toolkit for Roblox game creators." />
+  <meta property="og:image" content="images/og-image.png" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/mobile.css" />
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  🚀 Early access is live — get 3 months free with code <strong>FORGE3</strong> &nbsp;·&nbsp; <a href="#pricing">See plans →</a>
+</div>
+
+<!-- NAV -->
+<nav class="landing-nav">
+  <a href="#" class="nav-logo">
+    <div class="logo-icon">⚒️</div>
+    GameForge AI
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#demo">Try It</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+
+  <div class="nav-cta">
+    <button class="btn btn-ghost" data-modal="login">Sign In</button>
+    <button class="btn btn-primary" data-modal="signup">Get Started Free</button>
+  </div>
+
+  <button class="nav-hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div id="mobileNav" style="display:none; position:fixed; top:68px; left:0; right:0; background:var(--bg2); border-bottom:1px solid var(--border); padding:20px; z-index:999; flex-direction:column; gap:12px;">
+  <a href="#features" style="color:var(--text2); text-decoration:none; padding:10px 0; border-bottom:1px solid var(--border); display:block;">Features</a>
+  <a href="#demo" style="color:var(--text2); text-decoration:none; padding:10px 0; border-bottom:1px solid var(--border); display:block;">Try It</a>
+  <a href="#pricing" style="color:var(--text2); text-decoration:none; padding:10px 0; border-bottom:1px solid var(--border); display:block;">Pricing</a>
+  <button class="btn btn-primary" data-modal="signup" style="width:100%; margin-top:8px;">Get Started Free</button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+    <div class="hero-grid"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      AI-Powered Roblox Development
+    </div>
+
+    <h1>Build Roblox Games<br><span>10× Faster</span> With AI</h1>
+
+    <p>Generate scripts, game concepts, thumbnails, and monetization strategies in seconds. No coding experience required.</p>
+
+    <div class="hero-buttons">
+      <button class="btn btn-primary btn-large" data-modal="signup">
+        ⚒️ Start Building Free
+      </button>
+      <a href="#demo" class="btn btn-outline btn-large">
+        ▶ See It In Action
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats container">
+    <div class="stat-item">
+      <div class="stat-number"><span data-count="12400" data-suffix="+">0</span></div>
+      <div class="stat-label">Games Created</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number"><span data-count="8300" data-suffix="+">0</span></div>
+      <div class="stat-label">Active Creators</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number"><span data-count="98" data-suffix="%">0</span></div>
+      <div class="stat-label">Satisfaction Rate</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number"><span data-count="47" data-suffix="k+">0</span></div>
+      <div class="stat-label">Scripts Generated</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section" id="features">
+  <div class="container">
+    <div class="features-header reveal">
+      <div class="section-label">Everything You Need</div>
+      <h2 class="section-title">One platform. Every tool<br>Roblox creators need.</h2>
+      <p class="section-subtitle">From your first game idea to launch day and beyond — GameForge AI handles every part of the development cycle.</p>
+    </div>
+
+    <div class="features-grid">
+      <!-- Feature 1 -->
+      <div class="feature-card reveal" style="--card-color: rgba(255,92,53,0.3)">
+        <div class="feature-icon" style="background: rgba(255,92,53,0.15);">💡</div>
+        <h3>AI Game Idea Generator</h3>
+        <p>Describe a theme or genre, get a complete game concept with gameplay loop, progression system, monetization hooks, and viral mechanics — fully fleshed out.</p>
+        <span class="feature-tag">All Plans</span>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="feature-card reveal reveal-delay-1" style="--card-color: rgba(79,143,255,0.3)">
+        <div class="feature-icon" style="background: rgba(79,143,255,0.15);">📜</div>
+        <h3>Roblox Script Generator</h3>
+        <p>Generate working Lua scripts for leaderboards, gamepasses, NPC AI, shop systems, round managers, inventory, and more. Includes setup instructions and placement guides.</p>
+        <span class="feature-tag">Creator+</span>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="feature-card reveal reveal-delay-2" style="--card-color: rgba(155,95,255,0.3)">
+        <div class="feature-icon" style="background: rgba(155,95,255,0.15);">🖼️</div>
+        <h3>Thumbnail & Icon Generator</h3>
+        <p>AI-generated high-CTR Roblox thumbnails, game icons, and update banners. Optimized specifically for the Roblox discovery page algorithm.</p>
+        <span class="feature-tag">Creator+</span>
+      </div>
+
+      <!-- Feature 4 -->
+      <div class="feature-card reveal" style="--card-color: rgba(0,212,170,0.3)">
+        <div class="feature-icon" style="background: rgba(0,212,170,0.15);">💰</div>
+        <h3>Monetization Planner</h3>
+        <p>AI analyzes your game and recommends the optimal gamepass pricing, dev products, cosmetic items, and VIP features to maximize Robux revenue.</p>
+        <span class="feature-tag">Creator+</span>
+      </div>
+
+      <!-- Feature 5 -->
+      <div class="feature-card reveal reveal-delay-1" style="--card-color: rgba(255,202,58,0.3)">
+        <div class="feature-icon" style="background: rgba(255,202,58,0.15);">🎃</div>
+        <h3>Update & Event Generator</h3>
+        <p>Keep players coming back. Generate seasonal events, update roadmaps, and live service strategies like the top Roblox games use to maintain daily active users.</p>
+        <span class="feature-tag">Studio+</span>
+      </div>
+
+      <!-- Feature 6 -->
+      <div class="feature-card reveal reveal-delay-2" style="--card-color: rgba(255,92,53,0.3)">
+        <div class="feature-icon" style="background: rgba(255,92,53,0.15);">📢</div>
+        <h3>Advertising Strategy Generator</h3>
+        <p>Get complete TikTok scripts, YouTube ad copy, Discord launch playbooks, and Roblox sponsored ad strategies with targeting recommendations.</p>
+        <span class="feature-tag">Studio+</span>
+      </div>
+
+      <!-- Feature 7 -->
+      <div class="feature-card reveal" style="--card-color: rgba(79,143,255,0.3)">
+        <div class="feature-icon" style="background: rgba(79,143,255,0.15);">🔍</div>
+        <h3>AI Game Analyzer</h3>
+        <p>Paste your Roblox game link and get a full audit: retention issues, monetization gaps, player progression bottlenecks, and a prioritized improvement roadmap.</p>
+        <span class="feature-tag">Pro Studio</span>
+      </div>
+
+      <!-- Feature 8 -->
+      <div class="feature-card reveal reveal-delay-1" style="--card-color: rgba(155,95,255,0.3)">
+        <div class="feature-icon" style="background: rgba(155,95,255,0.15);">🛒</div>
+        <h3>Asset Marketplace</h3>
+        <p>Browse and sell maps, scripts, UI packs, and ad templates created by the community. Creators keep 70% of every sale. Find what you need in minutes.</p>
+        <span class="feature-tag">All Plans</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">From idea to published<br>game in hours.</h2>
+      <p class="section-subtitle">GameForge AI guides you through every step of the creation process, whether you're a complete beginner or an experienced developer.</p>
+    </div>
+
+    <div class="steps-container">
+      <div class="steps-list">
+        <div class="step-item active">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <div class="step-title">Describe Your Game</div>
+            <div class="step-desc">Tell GameForge AI your genre, theme, and vibe. The more detail you give, the better your results. Takes 30 seconds.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <div class="step-title">AI Generates Everything</div>
+            <div class="step-desc">Scripts, game concept, UI mockups, monetization plan, thumbnails, and a full marketing strategy are created instantly.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <div class="step-title">Export to Roblox Studio</div>
+            <div class="step-desc">Copy scripts directly into Roblox Studio with our placement guide. Everything is labeled and ready to drop in.</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <div class="step-title">Launch & Grow</div>
+            <div class="step-desc">Publish your game and execute your AI-built marketing plan. Track performance and use the Game Analyzer for ongoing improvements.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="steps-visual">
+        <!-- Panel 1 -->
+        <div class="step-panel active">
+          <div>
+            <div class="step-panel-header">
+              <div class="step-panel-icon">💡</div>
+              <div>
+                <div style="font-weight:700; font-size:0.95rem;">Game Concept Builder</div>
+                <div style="font-size:0.8rem; color:var(--text3);">Step 1 of 4</div>
+              </div>
+            </div>
+            <div class="mock-input">Horror game in an abandoned school 🏫</div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
+              <div class="demo-chip selected">Horror</div>
+              <div class="demo-chip">Puzzle</div>
+              <div class="demo-chip">Multiplayer</div>
+            </div>
+          </div>
+          <div class="mock-output">
+            <div class="mock-line accent"></div>
+            <div class="mock-line medium"></div>
+            <div class="mock-line short"></div>
+            <div class="mock-line"></div>
+            <div class="mock-line medium"></div>
+            <div style="margin-top:12px; font-size:0.75rem; color:var(--accent2); font-weight:600;">✓ Generating game concept...</div>
+          </div>
+        </div>
+        <!-- Panel 2 -->
+        <div class="step-panel">
+          <div>
+            <div class="step-panel-header">
+              <div class="step-panel-icon">📜</div>
+              <div>
+                <div style="font-weight:700; font-size:0.95rem;">Script Generator</div>
+                <div style="font-size:0.8rem; color:var(--text3);">Step 2 of 4</div>
+              </div>
+            </div>
+          </div>
+          <div class="mock-output" style="font-family:'Space Mono',monospace; font-size:0.75rem; color:var(--teal);">
+            <div style="color:var(--text3); margin-bottom:8px;">-- RoundManager.lua</div>
+            <div style="color:var(--blue);">local</div> Players = game:GetService("Players")<br>
+            <div style="color:var(--blue);">local</div> ROUND_TIME = 120<br><br>
+            <div style="color:var(--text3);">-- Wave spawning system</div><br>
+            <div style="color:var(--accent2);">function</div> startRound()<br>
+            &nbsp;&nbsp;spawnZombies(5)<br>
+            &nbsp;&nbsp;startTimer()<br>
+            end
+          </div>
+        </div>
+        <!-- Panel 3 -->
+        <div class="step-panel">
+          <div>
+            <div class="step-panel-header">
+              <div class="step-panel-icon">🖼️</div>
+              <div>
+                <div style="font-weight:700; font-size:0.95rem;">Thumbnail Generator</div>
+                <div style="font-size:0.8rem; color:var(--text3);">Step 3 of 4</div>
+              </div>
+            </div>
+          </div>
+          <div style="background:var(--bg); border-radius:10px; padding:16px; flex:1; display:flex; align-items:center; justify-content:center;">
+            <svg viewBox="0 0 280 180" xmlns="http://www.w3.org/2000/svg" style="width:100%; max-width:280px; border-radius:8px; overflow:hidden;">
+              <defs>
+                <linearGradient id="thumbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#0d0020"/>
+                  <stop offset="100%" style="stop-color:#1a0010"/>
+                </linearGradient>
+                <radialGradient id="ghostGlow" cx="50%" cy="40%" r="50%">
+                  <stop offset="0%" style="stop-color:rgba(255,100,255,0.3)"/>
+                  <stop offset="100%" style="stop-color:transparent"/>
+                </radialGradient>
+              </defs>
+              <rect width="280" height="180" fill="url(#thumbBg)"/>
+              <rect width="280" height="180" fill="url(#ghostGlow)"/>
+              <!-- School building silhouette -->
+              <rect x="20" y="80" width="240" height="100" fill="#0a0012" rx="2"/>
+              <rect x="40" y="60" width="200" height="30" fill="#0a0012"/>
+              <!-- Windows lit up red -->
+              <rect x="50" y="90" width="25" height="18" fill="rgba(255,50,50,0.6)" rx="2"/>
+              <rect x="90" y="90" width="25" height="18" fill="rgba(255,80,0,0.4)" rx="2"/>
+              <rect x="165" y="90" width="25" height="18" fill="rgba(255,50,50,0.7)" rx="2"/>
+              <rect x="205" y="90" width="25" height="18" fill="rgba(255,80,0,0.3)" rx="2"/>
+              <!-- Ghost figure -->
+              <ellipse cx="140" cy="70" rx="18" ry="22" fill="rgba(220,200,255,0.85)"/>
+              <rect x="122" y="82" width="36" height="20" fill="rgba(220,200,255,0.85)" rx="0 0 8 8"/>
+              <circle cx="133" cy="66" r="4" fill="#1a0030"/>
+              <circle cx="147" cy="66" r="4" fill="#1a0030"/>
+              <!-- Title text -->
+              <text x="140" y="35" text-anchor="middle" fill="white" font-size="16" font-weight="800" font-family="sans-serif">HAUNTED HIGH</text>
+              <text x="140" y="52" text-anchor="middle" fill="#ff7070" font-size="9" font-family="sans-serif" letter-spacing="2">CAN YOU ESCAPE?</text>
+              <!-- Fog effect -->
+              <rect x="0" y="130" width="280" height="50" fill="url(#ghostGlow)" opacity="0.4"/>
+            </svg>
+          </div>
+        </div>
+        <!-- Panel 4 -->
+        <div class="step-panel">
+          <div>
+            <div class="step-panel-header">
+              <div class="step-panel-icon">🚀</div>
+              <div>
+                <div style="font-weight:700; font-size:0.95rem;">Launch Dashboard</div>
+                <div style="font-size:0.8rem; color:var(--text3);">Step 4 of 4</div>
+              </div>
+            </div>
+          </div>
+          <div style="flex:1; display:flex; flex-direction:column; gap:10px;">
+            <div style="background:var(--bg); border-radius:8px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--text2);">📈 Daily Active Users</span>
+              <span style="font-weight:700; color:var(--teal);">+247</span>
+            </div>
+            <div style="background:var(--bg); border-radius:8px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--text2);">💎 Robux Earned Today</span>
+              <span style="font-weight:700; color:var(--accent2);">R$1,840</span>
+            </div>
+            <div style="background:var(--bg); border-radius:8px; padding:12px; display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--text2);">⭐ Game Rating</span>
+              <span style="font-weight:700; color:var(--accent3);">94% 👍</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO / TRY IT -->
+<section class="demo-section" id="demo">
+  <div class="container">
+    <div class="reveal" style="text-align:center; margin-bottom:0;">
+      <div class="section-label">Live Demo</div>
+      <h2 class="section-title">Try GameForge AI<br>right now — for free</h2>
+      <p class="section-subtitle" style="margin:12px auto 0;">No account needed. Just pick a tool and start generating.</p>
+    </div>
+
+    <div class="demo-container reveal" style="margin-top:48px;">
+      <div class="demo-tabs">
+        <button class="demo-tab active">💡 Game Ideas</button>
+        <button class="demo-tab">📜 Scripts</button>
+        <button class="demo-tab">💰 Monetization</button>
+        <button class="demo-tab">📢 Marketing</button>
+      </div>
+
+      <!-- Panel: Game Ideas -->
+      <div class="demo-panel" id="idea" style="display:grid;">
+        <div class="demo-input-side">
+          <div class="demo-label">Describe Your Game Idea</div>
+          <textarea class="demo-textarea" placeholder="Horror game in a school..."></textarea>
+          <div class="demo-label" style="margin-top:16px;">Quick Genres</div>
+          <div class="demo-options">
+            <button class="demo-chip">Horror</button>
+            <button class="demo-chip">Obby</button>
+            <button class="demo-chip">RPG</button>
+            <button class="demo-chip">Simulator</button>
+            <button class="demo-chip">Tycoon</button>
+            <button class="demo-chip">Battle Royale</button>
+          </div>
+          <button class="generate-btn">✨ Generate Game Concept</button>
+        </div>
+        <div class="demo-output-side">
+          <div class="demo-label">AI Output</div>
+          <div class="output-box">
+            <div class="output-placeholder">
+              <div class="icon">⚒️</div>
+              <div>Click Generate to see your game concept</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Scripts -->
+      <div class="demo-panel" id="script" style="display:none;">
+        <div class="demo-input-side">
+          <div class="demo-label">Describe the Script You Need</div>
+          <textarea class="demo-textarea" placeholder="Round system with zombie waves..."></textarea>
+          <div class="demo-label" style="margin-top:16px;">Script Types</div>
+          <div class="demo-options">
+            <button class="demo-chip">Leaderboard</button>
+            <button class="demo-chip">Gamepass</button>
+            <button class="demo-chip">NPC AI</button>
+            <button class="demo-chip">Round System</button>
+            <button class="demo-chip">Shop</button>
+            <button class="demo-chip">Teleport</button>
+          </div>
+          <button class="generate-btn">✨ Generate Script</button>
+        </div>
+        <div class="demo-output-side">
+          <div class="demo-label">Generated Lua Script</div>
+          <div class="output-box">
+            <div class="output-placeholder">
+              <div class="icon">📜</div>
+              <div>Your Roblox script will appear here</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Monetization -->
+      <div class="demo-panel" id="monetize" style="display:none;">
+        <div class="demo-input-side">
+          <div class="demo-label">Describe Your Game</div>
+          <textarea class="demo-textarea" placeholder="Zombie survival with 5 maps and 10 weapons..."></textarea>
+          <div class="demo-label" style="margin-top:16px;">Game Type</div>
+          <div class="demo-options">
+            <button class="demo-chip">Obby</button>
+            <button class="demo-chip">RPG</button>
+            <button class="demo-chip">Simulator</button>
+            <button class="demo-chip">Horror</button>
+            <button class="demo-chip">Battle</button>
+            <button class="demo-chip">Tycoon</button>
+          </div>
+          <button class="generate-btn">✨ Generate Monetization Plan</button>
+        </div>
+        <div class="demo-output-side">
+          <div class="demo-label">Monetization Strategy</div>
+          <div class="output-box">
+            <div class="output-placeholder">
+              <div class="icon">💰</div>
+              <div>Your revenue plan will appear here</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel: Marketing -->
+      <div class="demo-panel" id="marketing" style="display:none;">
+        <div class="demo-input-side">
+          <div class="demo-label">Describe Your Game & Audience</div>
+          <textarea class="demo-textarea" placeholder="Horror escape game, targeting ages 13-17..."></textarea>
+          <div class="demo-label" style="margin-top:16px;">Platforms</div>
+          <div class="demo-options">
+            <button class="demo-chip">TikTok</button>
+            <button class="demo-chip">YouTube</button>
+            <button class="demo-chip">Discord</button>
+            <button class="demo-chip">Twitter</button>
+            <button class="demo-chip">Reddit</button>
+            <button class="demo-chip">All Platforms</button>
+          </div>
+          <button class="generate-btn">✨ Generate Marketing Plan</button>
+        </div>
+        <div class="demo-output-side">
+          <div class="demo-label">Marketing Strategy</div>
+          <div class="output-box">
+            <div class="output-placeholder">
+              <div class="icon">📢</div>
+              <div>Your marketing plan will appear here</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <div class="pricing-header reveal">
+      <div class="section-label">Pricing</div>
+      <h2 class="section-title">Start free.<br>Scale when you're ready.</h2>
+      <p class="section-subtitle">No credit card required to get started. Upgrade anytime.</p>
+      <div class="pricing-toggle">
+        <span>Monthly</span>
+        <button class="toggle-switch" id="pricingToggle">
+          <div class="toggle-knob"></div>
+        </button>
+        <span>Yearly <span class="save-badge">Save 25%</span></span>
+      </div>
+    </div>
+
+    <div class="pricing-grid reveal">
+      <!-- Free -->
+      <div class="pricing-card">
+        <div class="plan-name">Free</div>
+        <div class="plan-price">
+          <div class="price-amount" data-plan="free">$0</div>
+          <div class="price-period">/month</div>
+        </div>
+        <div class="plan-tagline">For beginners exploring game creation</div>
+        <hr class="plan-divider"/>
+        <ul class="plan-features">
+          <li><span class="check">✓</span>5 AI generations per day</li>
+          <li><span class="check">✓</span>Basic game idea generator</li>
+          <li><span class="check">✓</span>Basic script templates</li>
+          <li><span class="check">✓</span>Community access</li>
+          <li><span class="cross">—</span><span style="color:var(--text3)">Thumbnail generator</span></li>
+          <li><span class="cross">—</span><span style="color:var(--text3)">Monetization planner</span></li>
+        </ul>
+        <button class="btn-plan" data-modal="signup">Get Started Free</button>
+      </div>
+
+      <!-- Creator -->
+      <div class="pricing-card featured">
+        <div class="featured-badge">🔥 Most Popular</div>
+        <div class="plan-name">Creator</div>
+        <div class="plan-price">
+          <div class="price-amount" data-plan="creator">$12</div>
+          <div class="price-period">/month</div>
+        </div>
+        <div class="plan-tagline">For serious solo developers</div>
+        <hr class="plan-divider"/>
+        <ul class="plan-features">
+          <li><span class="check">✓</span>Unlimited game ideas</li>
+          <li><span class="check">✓</span>100 script generations/mo</li>
+          <li><span class="check">✓</span>Thumbnail generator</li>
+          <li><span class="check">✓</span>Monetization planner</li>
+          <li><span class="check">✓</span>Advertising strategies</li>
+          <li><span class="cross">—</span><span style="color:var(--text3)">Team collaboration</span></li>
+        </ul>
+        <button class="btn-plan btn-plan-primary" data-modal="signup">Start Creator Plan</button>
+      </div>
+
+      <!-- Studio -->
+      <div class="pricing-card">
+        <div class="plan-name">Studio</div>
+        <div class="plan-price">
+          <div class="price-amount" data-plan="studio">$29</div>
+          <div class="price-period">/month</div>
+        </div>
+        <div class="plan-tagline">For small teams & studios</div>
+        <hr class="plan-divider"/>
+        <ul class="plan-features">
+          <li><span class="check">✓</span>Unlimited scripts</li>
+          <li><span class="check">✓</span>Unlimited thumbnails</li>
+          <li><span class="check">✓</span>AI Game Analyzer</li>
+          <li><span class="check">✓</span>Event & update generator</li>
+          <li><span class="check">✓</span>Full marketing tools</li>
+          <li><span class="check">✓</span>Team collaboration (5 seats)</li>
+        </ul>
+        <button class="btn-plan" data-modal="signup">Start Studio Plan</button>
+      </div>
+
+      <!-- Pro Studio -->
+      <div class="pricing-card">
+        <div class="plan-name">Pro Studio</div>
+        <div class="plan-price">
+          <div class="price-amount" data-plan="pro">$79</div>
+          <div class="price-period">/month</div>
+        </div>
+        <div class="plan-tagline">For Roblox studios making real revenue</div>
+        <hr class="plan-divider"/>
+        <ul class="plan-features">
+          <li><span class="check">✓</span>Everything in Studio</li>
+          <li><span class="check">✓</span>Priority AI processing</li>
+          <li><span class="check">✓</span>Advanced script generation</li>
+          <li><span class="check">✓</span>Full marketing campaigns</li>
+          <li><span class="check">✓</span>Custom analytics dashboard</li>
+          <li><span class="check">✓</span>Unlimited team seats</li>
+        </ul>
+        <button class="btn-plan" data-modal="signup">Start Pro Plan</button>
+      </div>
+    </div>
+
+    <!-- Money back -->
+    <div style="text-align:center; margin-top:36px; color:var(--text3); font-size:0.875rem;" class="reveal">
+      🔒 All paid plans include a <strong style="color:var(--text2)">14-day money-back guarantee.</strong> Cancel anytime. No questions asked.
+    </div>
+
+    <!-- COUPON CODE BOX -->
+    <div class="coupon-box reveal" style="margin-top:48px;">
+      <div class="coupon-box-inner">
+        <div class="coupon-box-left">
+          <div style="font-size:28px; margin-bottom:8px;">🎟️</div>
+          <div class="coupon-title">Have a promo code?</div>
+          <div class="coupon-subtitle">Enter it below to unlock a free plan, free month, or bonus generations instantly.</div>
+        </div>
+        <div class="coupon-box-right">
+          <div class="coupon-input-row">
+            <input type="text" id="pricing-coupon-input" class="coupon-field" placeholder="e.g. PRO-LIFE-A84X-PE99" autocomplete="off" spellcheck="false"/>
+            <button class="coupon-redeem-btn" id="pricing-coupon-btn">Redeem</button>
+          </div>
+          <div id="pricing-coupon-result" style="display:none; margin-top:10px; font-size:0.85rem;"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="reviews">
+  <div class="container">
+    <div class="testimonials-header reveal">
+      <div class="section-label">Creators Love It</div>
+      <h2 class="section-title">Join 8,300+ creators already<br>building with GameForge AI</h2>
+      <p class="section-subtitle">Real reviews from real Roblox developers.</p>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"I launched my first Roblox game in 3 days using GameForge. The script generator saved me weeks of learning Lua. The game has 2,000+ visits already!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #ff5c35, #ff8c14);">JK</div>
+          <div>
+            <div class="author-name">Jake K.</div>
+            <div class="author-role">First-time developer · Horror game creator</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"The monetization planner alone is worth the subscription. It suggested gamepasses I never thought of. We're making R$15,000/day now on our simulator."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #4f8fff, #9b5fff);">SR</div>
+          <div>
+            <div class="author-name">SkyRealm Studio</div>
+            <div class="author-role">Studio Plan · Simulator developer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"I'm 15 and not great at coding. GameForge gave me working scripts with explanations. My zombie survival game has a 91% like ratio. This tool is insane."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #00d4aa, #4f8fff);">AM</div>
+          <div>
+            <div class="author-name">Alex M.</div>
+            <div class="author-role">Free Plan → Creator · 15 years old</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"Used the marketing strategy tool before our obby launch. Followed the TikTok plan exactly. We went viral with 40k visits in 48 hours. Zero paid ads."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #ff5c35, #9b5fff);">LM</div>
+          <div>
+            <div class="author-name">Luna M.</div>
+            <div class="author-role">Creator Plan · Obby developer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"Our team of 3 uses the Studio plan. The collaboration features are smooth, the AI game analyzer caught retention issues we never noticed. Highly recommend."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #ffca3a, #ff8c14);">VG</div>
+          <div>
+            <div class="author-name">Vortex Games</div>
+            <div class="author-role">Studio Plan · 3-person team</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"The thumbnail generator is legitimately incredible. Our CTR went from 8% to 24% after switching to AI-generated thumbnails. More visits, more revenue. Simple math."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #9b5fff, #4f8fff);">RP</div>
+          <div>
+            <div class="author-name">RetroPixel Dev</div>
+            <div class="author-role">Pro Studio · Full-time Roblox developer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div style="text-align:center;" class="reveal">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">Frequently asked questions</h2>
+    </div>
+
+    <div class="faq-container reveal">
+      <div class="faq-item">
+        <button class="faq-question">
+          Do I need coding experience to use GameForge AI?
+          <div class="faq-arrow">▼</div>
+        </button>
+        <div class="faq-answer">
+          <p>Not at all! GameForge AI is built for all skill levels. Beginners get fully working scripts with step-by-step placement instructions. Experienced developers can use it to speed up their workflow and generate complex systems in seconds.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do the generated scripts actually work in Roblox Studio?
+          <div class="faq-arrow">▼</div>
+        </button>
+        <div class="faq-answer">
+          <p>Yes — every script is written in Roblox LuaU and tested to work with current Roblox APIs. Each script comes with setup instructions and an explanation of where to place each piece. For complex systems, we include placeholder comments so you know exactly what to customize.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Is GameForge AI compliant with Roblox's Terms of Service?
+          <div class="faq-arrow">▼</div>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. GameForge AI generates standard, legitimate game development content. We don't create exploits, hacks, or anything that violates Roblox's Terms of Service. All scripts, monetization strategies, and marketing plans comply with Roblox platform rules.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I cancel my subscription at any time?
+          <div class="faq-arrow">▼</div>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, absolutely. You can cancel your subscription at any time from your account dashboard with no cancellation fees. If you cancel, you'll retain access until the end of your billing period. All paid plans also include a 14-day money-back guarantee.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How is GameForge AI different from other AI tools?
+          <div class="faq-arrow">▼</div>
+        </button>
+        <div class="faq-answer">
+          <p>Most AI tools are general-purpose. GameForge AI is built exclusively for Roblox game development. Every feature — from scripts to thumbnails to monetization plans — is specifically designed for the Roblox ecosystem. We also offer end-to-end coverage: idea → build → launch → grow, all in one platform.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What's the Asset Marketplace?
+          <div class="faq-arrow">▼</div>
+        </button>
+        <div class="faq-answer">
+          <p>The Asset Marketplace lets GameForge users buy and sell Roblox development assets: maps, pre-written script packs, UI designs, thumbnail templates, and more. Sellers keep 70% of every sale. It's a great way for experienced developers to monetize their work and for beginners to find high-quality, ready-to-use assets.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <h2>Ready to build your<br><span style="background: linear-gradient(135deg, var(--accent), var(--accent2), var(--accent3)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip:text;">first Roblox game?</span></h2>
+      <p>Join 8,300+ creators who are already using AI to build faster, earn more Robux, and grow their games.</p>
+      <div class="cta-buttons">
+        <button class="btn btn-primary btn-large" data-modal="signup">
+          ⚒️ Start Building Free
+        </button>
+        <a href="#features" class="btn btn-outline btn-large">
+          Explore Features
+        </a>
+      </div>
+      <p style="font-size:0.8rem; color:var(--text3); margin-top:16px;">No credit card required · Free plan forever · Cancel anytime</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo" style="margin-bottom:0">
+        <div class="logo-icon">⚒️</div>
+        GameForge AI
+      </a>
+      <p>The complete AI toolkit for Roblox game creators. Build, launch, and grow your game — all from one dashboard.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Product</h4>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#demo">Try It Free</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#">Asset Marketplace</a></li>
+        <li><a href="#">Changelog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Script Library</a></li>
+        <li><a href="#">Creator Blog</a></li>
+        <li><a href="#">Tutorials</a></li>
+        <li><a href="#">Discord Community</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025 GameForge AI. All rights reserved. · <a href="privacy.html" style="color:var(--text3);text-decoration:none;">Privacy</a> · <a href="terms.html" style="color:var(--text3);text-decoration:none;">Terms</a></span>
+    <span>Not affiliated with Roblox Corporation.</span>
+  </div>
+</footer>
+
+<!-- AUTH MODAL -->
+<div class="modal-overlay" id="authModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h2 class="modal-title">Create your account</h2>
+    <p class="modal-subtitle">Start building Roblox games with AI. Free forever.</p>
+
+    <div class="form-group">
+      <label class="form-label">Email Address</label>
+      <input type="email" class="form-input" placeholder="you@example.com" />
+    </div>
+    <div class="form-group">
+      <label class="form-label">Password</label>
+      <input type="password" class="form-input" placeholder="Create a strong password" />
+    </div>
+
+    <button class="btn btn-primary" style="width:100%; padding:14px; font-size:1rem; border-radius:10px; margin-top:8px; justify-content:center;">
+      ⚒️ Create Free Account
+    </button>
+
+    <p style="text-align:center; margin-top:16px; font-size:0.85rem; color:var(--text3);">
+      Already have an account? <a href="#" style="color:var(--accent2);" onclick="openModal('login'); return false;">Sign in</a>
+    </p>
+
+    <p style="text-align:center; margin-top:12px; font-size:0.75rem; color:var(--text3);">
+      By signing up you agree to our <a href="#" style="color:var(--text2);">Terms</a> and <a href="#" style="color:var(--text2);">Privacy Policy</a>.
+    </p>
+  </div>
+</div>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<!-- Stripe -->
+<script src="https://js.stripe.com/v3/"></script>
+<!-- App -->
+<script src="js/config.js"></script>
+<script src="js/coupons.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/payments.js"></script>
+<script src="js/main.js"></script>
+<script src="js/index.js"></script>
+
+<!-- COOKIE BANNER -->
+<div id="cookieBanner" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:var(--bg2);border-top:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+  <p style="font-size:0.82rem;color:var(--text2);margin:0;max-width:600px;">
+    We use essential cookies to keep you signed in. No tracking or advertising cookies. 
+    <a href="privacy.html" style="color:var(--accent2);text-decoration:underline;">Learn more</a>
+  </p>
+  <div style="display:flex;gap:10px;flex-shrink:0;">
+    <button onclick="acceptCookies()" style="padding:8px 20px;background:linear-gradient(135deg,var(--accent),var(--accent2));border:none;border-radius:8px;color:white;font-family:'Syne',sans-serif;font-weight:700;font-size:0.82rem;cursor:pointer;">Accept</button>
+    <a href="privacy.html" style="padding:8px 16px;background:var(--surface);border:1px solid var(--border);border-radius:8px;color:var(--text2);font-size:0.82rem;text-decoration:none;display:flex;align-items:center;">More info</a>
+  </div>
+</div>
+<script>
+function acceptCookies() {
+  localStorage.setItem('gf_cookies_accepted', '1');
+  document.getElementById('cookieBanner').style.display = 'none';
+}
+(function() {
+  if (!localStorage.getItem('gf_cookies_accepted')) {
+    document.getElementById('cookieBanner').style.display = 'flex';
+  }
+})();
+</script>
+
+</body>
+</html>
